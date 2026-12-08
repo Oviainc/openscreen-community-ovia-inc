@@ -20,6 +20,14 @@ Our agent work needs to be shown, not just described — a demo video is often t
 
 OpenScreen was selected from our standing shortlist and approved on November 15, 2026. This fork is the community continuation of the archived openscreen project already held as openscreen-oviainc, and is for evaluating the successor. The original project was created by Siddharth Vaddem and archived after v1.5.0; development moved to the community repository with his approval, under the same name and the same MIT license. We hold this fork so the OVIA collection has a stable place to evaluate the community continuation alongside the archived original.
 
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines: des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. OpenScreen occupe, sur nos étagères, le siège de capture du groupe vidéo et production virtuelle, dans sa continuation communautaire: une application libre qui enregistre l'écran et transforme la prise en démonstrations soignées, avec sous titres transcrits sur l'appareil et un assistant de montage. Nous évaluons le flux de production de démonstrations, les limites de capture par plateforme, le traitement du zoom et du mouvement, et la forme libre pour un usage commercial. Licence: MIT; tout le crédit revient aux auteurs amont, à commencer par le créateur du projet original.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: sistemas que responden, aprenden, crean, sumergen, aseguran y duran, todo gestionado de principio a fin. OpenScreen ocupa, en nuestros estantes, el asiento de captura del grupo de vídeo y producción virtual, en su continuación comunitaria: una aplicación libre que graba la pantalla y convierte la toma en demostraciones pulidas, con subtítulos transcritos en el dispositivo y un asistente de edición. Evaluamos el flujo de producción de demostraciones, los límites de captura por plataforma, el tratamiento del zoom y del movimiento, y la forma libre para uso comercial. Licencia: MIT; todo el crédito es de los autores originales, empezando por el creador del proyecto original.
+
 ## OVIA modifications
 
 This repository is a fork of [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen).
@@ -29,6 +37,8 @@ Our modifications are limited to this README section and repository metadata unl
 Credit remains with the upstream authors, and the licence is preserved: MIT License.
 
 This fork was created on November 15, 2026.
+
+Sync status at this pass, December 7, 2026: diverged, ahead 1 documentation commit, behind 306 upstream commits. No sync was applied in this pass; a reviewed sync is the recommendation, and the standing comparison with the archived original held as openscreen-oviainc stays part of that decision. Upstream ships no translated README editions of its own.
 
 ---
 <p align="center">
