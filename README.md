@@ -14,7 +14,7 @@ OpenScreen is a free, open-source desktop app for recording your screen and turn
 
 ## Why this project sits in the OVIA collection
 
-Our agent work needs to be shown, not just described — a demo video is often the fastest way to explain what a feature does. OpenScreen sits in the collection as the virtual production tool: it records the screen, edits the take with AI assistance, and exports polished demos ready to post. It also fits the AI agent work directly, since its CLI and demo skill let an agent record and ship a video of a change alongside the code.
+Our agent work needs to be shown, not just described, a demo video is often the fastest way to explain what a feature does. OpenScreen sits in the collection as the virtual production tool: it records the screen, edits the take with AI assistance, and exports polished demos ready to post. It also fits the AI agent work directly, since its CLI and demo skill let an agent record and ship a video of a change alongside the code.
 
 ## Story
 
